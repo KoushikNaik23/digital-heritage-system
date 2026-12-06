@@ -1,0 +1,6 @@
+{
+  "name": "Digital Heritage System (Moodbidre & Manglore)",
+  "description": "Digital Heritage System (Moodbidre & Manglore) preserving monuments, traditional dances, folk music, cultural festival songs, and oral histories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

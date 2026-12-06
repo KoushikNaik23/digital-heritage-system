@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f7f4ee;
+    --bg-surface: #fbf9f5;
+    --bg-limestone: #ebe6df;
+    --text-primary: #1c1917;
+    --text-muted: #57534e;
+    --forest-primary: #143628;
+    --forest-hover: #1b4332;
+    --terracotta: #9a3412;
+  }
+
+  .dark {
+    --bg-canvas: #0e1713;
+    --bg-surface: #14211b;
+    --bg-limestone: #1d2f27;
+    --text-primary: #ece7dc;
+    --text-muted: #a6b0a8;
+    --forest-primary: #2d6a4f;
+    --forest-hover: #40916c;
+    --terracotta: #d97757;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Cormorant Garamond", "Noto Sans Kannada", Georgia, serif;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle traditional coastal Karnataka stepped gable motif divider */
+.karavali-divider {
+  background-image: linear-gradient(to right, transparent, rgba(154, 52, 18, 0.28), transparent);
+  height: 1px;
+}
+
+/* Leaflet map integration & dark mode tile refinement */
+.leaflet-container {
+  font-family: "Plus Jakarta Sans", "Noto Sans Kannada", sans-serif;
+  background: #e9e4da;
+}
+
+.dark .leaflet-container {
+  background: #101d17;
+}
+
+.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(88%) contrast(88%) saturate(75%);
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background: #14211b;
+  color: #ece7dc;
+  border: 1px solid #263d33;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
