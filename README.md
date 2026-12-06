@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Karavali Heritage Explorer
 
-# Run and deploy your AI Studio app
+## Digital Heritage Preservation and Cultural Information Portal
 
-This contains everything you need to run your app locally.
+A digital platform dedicated to preserving and exploring the cultural heritage of Moodbidri and Mangaluru, Karnataka.
 
-View your app in AI Studio: https://ai.studio/apps/07e79b66-a96b-4929-a53e-c72d1c66e01a
+## Features
+- Heritage places and historical information
+- Interactive heritage map
+- Photo gallery
+- Kannada and English language support
+- Favourite heritage places
+- AI Heritage Information Assistant
+- Virtual heritage exploration
+- Weather and visitor information
+- Community contributions
 
-## Run Locally
+## Technologies Used
+- React
+- TypeScript
+- Vite
+- Node.js
+- Express
+- SQLite / JSON data storage
+- Gemini AI API
+- Leaflet Maps
 
-**Prerequisites:**  Node.js
+## Project Purpose
+To preserve, promote, and share the rich cultural heritage of the Karavali region.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Developed as an Academic Project
+Digital Heritage Preservation and Cultural Information Portal.
