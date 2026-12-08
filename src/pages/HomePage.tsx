@@ -31,6 +31,7 @@ import { HeritageMedia } from '../components/MuseumArtwork';
 import { VisitorEssentialsBlock } from '../components/VisitorEssentialsBlock';
 import { PLACE_SECTIONS } from '../data/placeSections';
 import { CATEGORY_KN, DISTRICT_KN, PERIOD_KN, t, tr } from '../i18n/translations';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 interface HomePageProps {
   lang: LanguageCode;
@@ -225,7 +226,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="lg:col-span-6 flex flex-col">
               <div className="relative flex-1 rounded-xl overflow-hidden border border-stone-200 dark:border-[#24382F]">
                 <HeritageMedia
-                  src="/images/heritage/saavira-kambada-basadi.jpg"
+                  src={publicAssetUrl('/images/heritage/saavira-kambada-basadi.jpg')}
                   alt={tr(lang, 'Saavira Kambada Basadi in Moodbidri, Karnataka', 'ಮೂಡುಬಿದಿರೆಯ ಸಾವಿರ ಕಂಬದ ಬಸದಿ')}
                   title={tr(lang, 'Saavira Kambada Basadi', 'ಸಾವಿರ ಕಂಬದ ಬಸದಿ')}
                   category={tr(lang, 'Moodbidri · 1430 CE', 'ಮೂಡುಬಿದಿರೆ · ಕ್ರಿ.ಶ. 1430')}
@@ -657,7 +658,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <HeritageMedia
-              src="/images/heritage/art-yakshagana.jpg"
+              src={publicAssetUrl('/images/heritage/art-yakshagana.jpg')}
               alt={tr(lang, 'Yakshagana Thenkuthittu artist', 'ತೆಂಕುತಿಟ್ಟು ಯಕ್ಷಗಾನ ಕಲಾವಿದರು')}
               title={tr(lang, 'Yakshagana, Pili Nalike & Folk Dances', 'ಯಕ್ಷಗಾನ, ಪಿಲಿ ನಲಿಕೆ ಮತ್ತು ಜಾನಪದ ನೃತ್ಯಗಳು')}
               aspectClass="aspect-[16/9]"
@@ -883,7 +884,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
           <h2 className="font-display text-3xl font-semibold">{t(lang, 'archiveTitle')}</h2>
           <HeritageMedia
-            src="/images/heritage/arch-kadri-dpla.jpg"
+            src={publicAssetUrl('/images/heritage/arch-kadri-dpla.jpg')}
             alt={tr(lang, 'Archival photograph of Kadri Manjunatha Temple in Mangaluru (South Canara)', 'ಮಂಗಳೂರಿನ ಕದ್ರಿ ಮಂಜುನಾಥ ದೇವಾಲಯದ ಐತಿಹಾಸಿಕ ಛಾಯಾಚಿತ್ರ')}
             title={tr(lang, 'Kadri Manjunatha Temple — Historical Archive Plate', 'ಕದ್ರಿ ಮಂಜುನಾಥ ದೇವಾಲಯ — ಐತಿಹಾಸಿಕ ಸಂಗ್ರಹ ಫಲಕ')}
             aspectClass="aspect-[16/9]"

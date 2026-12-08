@@ -25,6 +25,7 @@ import { getSectionForCategory } from '../data/placeSections';
 import { HeritageMedia } from '../components/MuseumArtwork';
 import { ReportIssueModal } from '../components/ReportIssueModal';
 import { CATEGORY_KN, DISTRICT_KN, HERITAGE_TYPE_KN, PERIOD_KN, t, tr } from '../i18n/translations';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 interface PlaceDetailPageProps {
   lang: LanguageCode;
@@ -489,13 +490,13 @@ export const PlaceDetailPage: React.FC<PlaceDetailPageProps> = ({
               </div>
               <div className="relative aspect-[16/9] rounded-lg overflow-hidden border border-stone-300 dark:border-[#2A4237] select-none">
                 <img
-                  src={place.imageUrl}
+                  src={publicAssetUrl(place.imageUrl)}
                   alt={`${place.name} present view`}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
                 <img
-                  src={place.oldImageUrl || place.imageUrl}
+                  src={publicAssetUrl(place.oldImageUrl || place.imageUrl)}
                   alt={`${place.name} historical archive view`}
                   referrerPolicy="no-referrer"
                   className={`absolute inset-0 w-full h-full object-cover ${place.oldImageUrl ? '' : 'grayscale sepia-[.35] contrast-110'}`}

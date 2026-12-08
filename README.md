@@ -25,6 +25,15 @@ A digital platform dedicated to preserving and exploring the cultural heritage o
 - Gemini AI API
 - Leaflet Maps
 
+## GitHub Pages Deployment
+
+The GitHub Actions workflow builds the Vite frontend and deploys the `dist` folder to
+`https://koushiknaik23.github.io/digital-heritage-system/`. In repository settings, set
+**Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+
+GitHub Pages hosts only static files. Authentication, contributions, curator tools, and
+the AI guide require the Express API and will need a separately hosted backend.
+
 ## Project Purpose
 To preserve, promote, and share the rich cultural heritage of the Karavali region.
 

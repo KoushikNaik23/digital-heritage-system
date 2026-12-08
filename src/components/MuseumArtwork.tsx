@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Landmark, Compass, BookOpen, Camera } from 'lucide-react';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 interface HeritageMediaProps {
   src?: string;
@@ -85,7 +86,7 @@ export const HeritageMedia: React.FC<HeritageMediaProps> = ({
     <div className={`relative overflow-hidden bg-stone-200 dark:bg-[#192821] ${aspectClass} ${className}`}>
       <div className="w-full h-full transition-transform duration-500 group-hover:scale-[1.03]">
         <img
-          src={src}
+          src={publicAssetUrl(src)}
           alt={alt}
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}

@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { LanguageCode, UserProfile } from '../types/heritage';
 import { t, tr } from '../i18n/translations';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 interface StartingLoginScreenProps {
   lang: LanguageCode;
@@ -221,7 +222,7 @@ export const StartingLoginScreen: React.FC<StartingLoginScreenProps> = ({
           <figure className="space-y-2">
             <div className="relative aspect-[16/10] rounded-xl overflow-hidden border border-stone-200 dark:border-[#24382F] bg-stone-100 dark:bg-[#14211B]">
               <img
-                src="/images/heritage/saavira-kambada-basadi.jpg"
+                src={publicAssetUrl('/images/heritage/saavira-kambada-basadi.jpg')}
                 alt={tr(
                   lang,
                   'Saavira Kambada Basadi stone pillared hall in Moodbidri',
